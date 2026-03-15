@@ -1,0 +1,11 @@
+# IntelliJ IDEA project files
+.idea/
+.gigaide/
+*.iws
+*.iml
+*.ipr
+
+# Other IDE files
+.DS_Store
+out/
+target/
